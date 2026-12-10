@@ -1,6 +1,6 @@
     4.2) There is a code line “max_val = 0”, so when I put the negative numbers, the code assumes that there is no biggest number there, so it puts 0 instead of -2.
 
-7) It does not use Python’s built-in max()
+    7) It does not use Python’s built-in max()
    
 Reflections: 
 
